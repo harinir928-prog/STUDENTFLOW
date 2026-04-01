@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StudyFlow - Weekly</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="app-layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="main-content">
+    <div class="page-title">📊 Weekly Summary</div>
+
+    <div class="card">
+      <div class="week-nav">
+        <button id="prevWeek">&#8592; Prev</button>
+        <span id="weekLabel"></span>
+        <button id="nextWeek">Next &#8594;</button>
+      </div>
+      <div class="stats-row" id="weekStats"></div>
+    </div>
+
+    <div class="card">
+      <div class="week-grid" id="weekGrid"></div>
+    </div>
+  </main>
+</div>
+<script src="sidebar.js"></script>
+<script src="weekly.js"></script>
+</body>
+</html>

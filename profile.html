@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StudyFlow - Profile</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="app-layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="main-content">
+    <div class="page-title">👤 Profile & Settings</div>
+
+    <div class="card" style="max-width:500px">
+      <div class="profile-avatar" id="profileAvatar">🎓</div>
+      <h3 id="profileName" style="margin-bottom:4px"></h3>
+      <p style="color:var(--subtext);font-size:0.9rem;margin-bottom:24px" id="profileEmail"></p>
+
+      <form id="profileForm">
+        <div class="input-group">
+          <label>Full Name</label>
+          <input type="text" id="pName" required/>
+        </div>
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" id="pEmail" required/>
+        </div>
+        <div class="input-group">
+          <label>New Password <span style="font-weight:400;color:var(--subtext)">(leave blank to keep current)</span></label>
+          <input type="password" id="pPassword" placeholder="New password"/>
+        </div>
+        <span class="error-msg"   id="profileError"></span>
+        <span class="success-msg" id="profileSuccess"></span>
+        <button type="submit" class="btn-primary">Save Changes</button>
+      </form>
+    </div>
+
+    <div class="card" style="max-width:500px">
+      <h3 style="margin-bottom:16px">🎨 Theme Color</h3>
+      <div class="theme-options" id="themeOptions">
+        <button class="theme-btn" data-color="purple" style="background:linear-gradient(135deg,#667eea,#764ba2)" title="Purple"></button>
+        <button class="theme-btn" data-color="blue"   style="background:linear-gradient(135deg,#2193b0,#6dd5ed)" title="Blue"></button>
+        <button class="theme-btn" data-color="green"  style="background:linear-gradient(135deg,#11998e,#38ef7d)" title="Green"></button>
+        <button class="theme-btn" data-color="orange" style="background:linear-gradient(135deg,#f7971e,#ffd200)" title="Orange"></button>
+        <button class="theme-btn" data-color="pink"   style="background:linear-gradient(135deg,#f953c6,#b91d73)" title="Pink"></button>
+        <button class="theme-btn" data-color="red"    style="background:linear-gradient(135deg,#cb2d3e,#ef473a)" title="Red"></button>
+      </div>
+    </div>
+
+    <div class="card" style="max-width:500px">
+      <h3 style="margin-bottom:16px">📊 My Stats</h3>
+      <div class="stats-row" id="profileStats"></div>
+    </div>
+
+  </main>
+</div>
+<script src="sidebar.js"></script>
+<script src="profile.js"></script>
+</body>
+</html>

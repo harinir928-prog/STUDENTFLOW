@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StudyFlow - Notes</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="app-layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="main-content">
+    <div class="page-title">📝 Notes</div>
+    <div class="card">
+      <div class="notes-layout">
+        <div class="notes-sidebar">
+          <button class="btn-sm new" id="newNoteBtn" style="width:100%;margin-bottom:12px">+ New Note</button>
+          <div class="notes-list" id="notesList"></div>
+        </div>
+        <div class="notes-editor">
+          <div class="notes-toolbar">
+            <input type="text" id="noteTitle" placeholder="Note title..."/>
+            <select id="noteSubject">
+              <option value="General">General</option>
+              <option value="Math">Math</option>
+              <option value="Science">Science</option>
+              <option value="English">English</option>
+              <option value="History">History</option>
+              <option value="Other">Other</option>
+            </select>
+            <button class="btn-sm save" id="saveNoteBtn">💾 Save</button>
+            <button class="btn-sm del"  id="delNoteBtn">🗑️ Delete</button>
+          </div>
+          <textarea id="noteContent" placeholder="Start writing your notes here..."></textarea>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="sidebar.js"></script>
+<script src="notes.js"></script>
+</body>
+</html>

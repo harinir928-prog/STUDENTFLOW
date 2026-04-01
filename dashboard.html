@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StudyFlow - Dashboard</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="app-layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="main-content">
+    <div class="page-title">Dashboard</div>
+
+    <div class="quote-box" id="quoteBox"></div>
+
+    <div class="stats-row">
+      <div class="stat-card"><span class="stat-num" id="totalTasks">0</span><span class="stat-label">Total Tasks Today</span></div>
+      <div class="stat-card"><span class="stat-num" id="completedTasks">0</span><span class="stat-label">Completed</span></div>
+      <div class="stat-card"><span class="stat-num" id="pendingTasks">0</span><span class="stat-label">Pending</span></div>
+      <div class="stat-card"><span class="stat-num" id="streakCount">0</span><span class="stat-label">🔥 Day Streak</span></div>
+    </div>
+
+    <div class="card">
+      <div class="streak-badge" id="streakBadge">🔥 0 Day Streak</div>
+      <div class="progress-wrap">
+        <div class="progress-label" id="progressLabel">Today's Progress: 0%</div>
+        <div class="progress-bar-bg"><div class="progress-bar-fill" id="progressFill" style="width:0%"></div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-bottom:16px">Today's Tasks <span style="font-size:0.85rem;color:var(--subtext);font-weight:400" id="todayDate"></span></h3>
+      <div id="dashTaskList" class="task-list"></div>
+    </div>
+
+  </main>
+</div>
+<div id="confettiContainer"></div>
+<script src="sidebar.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>

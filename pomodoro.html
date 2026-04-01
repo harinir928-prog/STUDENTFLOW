@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StudyFlow - Pomodoro</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="app-layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="main-content">
+    <div class="page-title">⏱️ Pomodoro Timer</div>
+
+    <div class="card" style="max-width:480px;margin:0 auto">
+      <div class="pomodoro-wrap">
+        <div class="timer-circle">
+          <div class="timer-display" id="timerDisplay">25:00</div>
+          <div class="timer-mode"   id="timerMode">Focus Time</div>
+        </div>
+
+        <div class="timer-controls">
+          <button class="btn-timer start" id="startBtn">▶ Start</button>
+          <button class="btn-timer pause" id="pauseBtn" disabled>⏸ Pause</button>
+          <button class="btn-timer reset" id="resetBtn">↺ Reset</button>
+        </div>
+
+        <div class="pomodoro-settings">
+          <div class="pomo-set">
+            <label>Focus (min)</label>
+            <input type="number" id="focusMin" value="25" min="1" max="60"/>
+          </div>
+          <div class="pomo-set">
+            <label>Short Break (min)</label>
+            <input type="number" id="shortMin" value="5" min="1" max="30"/>
+          </div>
+          <div class="pomo-set">
+            <label>Long Break (min)</label>
+            <input type="number" id="longMin" value="15" min="1" max="60"/>
+          </div>
+        </div>
+
+        <div class="pomo-sessions" id="pomoSessions">
+          <p style="margin-bottom:8px;font-weight:600">Sessions completed today:</p>
+          <div id="pomoDots"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="sidebar.js"></script>
+<script src="pomodoro.js"></script>
+</body>
+</html>

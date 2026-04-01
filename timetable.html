@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StudyFlow - Timetable</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="app-layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="main-content">
+    <div class="page-title">🗓️ Weekly Timetable</div>
+    <div class="card">
+      <div class="timetable-grid">
+        <table class="tt-table" id="ttTable"></table>
+      </div>
+    </div>
+  </main>
+</div>
+
+<!-- Cell Modal -->
+<div class="modal-overlay" id="cellModal">
+  <div class="modal">
+    <h3>Add to Schedule</h3>
+    <div class="input-group"><label>Subject / Activity</label><input type="text" id="cellSubject" placeholder="e.g. Math Revision"/></div>
+    <div class="modal-actions">
+      <button class="btn-secondary" id="cancelCell">Cancel</button>
+      <button class="btn-primary"   id="saveCell"   style="margin-top:0">Add</button>
+    </div>
+  </div>
+</div>
+
+<script src="sidebar.js"></script>
+<script src="timetable.js"></script>
+</body>
+</html>
